@@ -9,7 +9,7 @@ jobs:
   build-report:
     runs-on: ubuntu-latest
     env:
-      DATABASE_URL: \${{ secrets.DATABASE_URL }}
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
