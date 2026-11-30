@@ -40,15 +40,15 @@ def main() -> int:
 
     markdown_path = output_dir / "monthly_summary.md"
     with markdown_path.open("w", encoding="utf-8") as output:
-        output.write("# Monthly sales summary\\n\\n")
-        output.write("| Month | Orders | Units | Revenue | Average order value |\\n")
-        output.write("|---|---:|---:|---:|---:|\\n")
+        output.write("# Monthly sales summary\n\n")
+        output.write("| Month | Orders | Units | Revenue | Average order value |\n")
+        output.write("|---|---:|---:|---:|---:|\n")
         for row in rows:
             output.write(
-                f"| {row[0]} | {row[1]} | {row[2]} | {row[3]} | {row[4]} |\\n"
+                f"| {row[0]} | {row[1]} | {row[2]} | {row[3]} | {row[4]} |\n"
             )
         if not rows:
-            output.write("\\nNo completed sales were found for the selected period.\\n")
+            output.write("\nNo completed sales were found for the selected period.\n")
 
     print(f"Wrote {csv_path} and {markdown_path}")
     return 0
