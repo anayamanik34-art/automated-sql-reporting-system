@@ -54,3 +54,11 @@ For a local machine, schedule the command with Windows Task Scheduler or cron. E
 - \`.github/workflows/monthly-report.yml\` — scheduled/manual automation
 
 The scheduled workflow requires a reachable database and the secret above. It is intentionally not configured with real credentials or a hosted database.
+
+## Screenshots and sample output
+
+This is an automated report pipeline rather than a graphical application. Running the command produces monthly_sales.csv and monthly_summary.md; the workflow stores generated reports as a GitHub Actions artifact.
+
+## Business value
+
+Repeatable monthly metrics and scheduled delivery reduce manual report assembly and give teams a consistent starting point for reviewing orders, units, revenue, and average order value.
