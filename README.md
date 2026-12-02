@@ -62,3 +62,7 @@ This is an automated report pipeline rather than a graphical application. Runnin
 ## Business value
 
 Repeatable monthly metrics and scheduled delivery reduce manual report assembly and give teams a consistent starting point for reviewing orders, units, revenue, and average order value.
+
+## Tech stack
+
+PostgreSQL 14+ · Python 3.11+ · SQL · CSV/Markdown outputs · GitHub Actions.
